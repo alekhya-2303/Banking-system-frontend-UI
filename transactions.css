@@ -1,0 +1,383 @@
+:root {
+  --primary: #1361c6;
+  --primary-dark: #0f4f9a;
+  --secondary: #f4f7fb;
+  --text-dark: #0f1a2b;
+  --text-muted: #5e6b84;
+  --accent: #17b890;
+  --success: #17b890;
+  --danger: #d9534f;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header.hero {
+  background: linear-gradient(
+      rgba(9, 20, 40, 0.7),
+      rgba(9, 20, 40, 0.8)
+    ),
+    url("https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1600&q=60")
+      center/cover no-repeat;
+  color: #ffffff;
+  padding-bottom: 4rem;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 5%;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  font-weight: 500;
+}
+
+.nav-links a {
+  color: #d7e6ff;
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  border-color: var(--accent);
+}
+
+.nav-icons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.nav-icons button {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: #ffffff;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.nav-icons button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.banner {
+  text-align: center;
+  padding: 3rem 10% 0;
+}
+
+.banner h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.banner p {
+  font-size: 1.2rem;
+  color: #d7e6ff;
+}
+
+main {
+  padding: 3rem 5%;
+  margin-top: -5rem;
+}
+
+.panel {
+  background: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 15px 35px rgba(15, 26, 43, 0.08);
+  padding: 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.single-account {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.single-account div h4 {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  margin-bottom: 0.35rem;
+}
+
+.single-account div p {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.account-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.account-actions button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.account-actions button:hover {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: var(--secondary);
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.9rem 0.75rem;
+  border-bottom: 1px solid #e1e7f5;
+  font-size: 0.95rem;
+}
+
+tbody tr:nth-child(odd) {
+  background: #fbfdff;
+}
+
+tbody tr:hover {
+  background: rgba(19, 97, 198, 0.08);
+}
+
+.badge {
+  display: inline-block;
+  min-width: 90px;
+  text-align: center;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.badge.success {
+  background: rgba(23, 184, 144, 0.15);
+  color: var(--success);
+}
+
+.badge.failed {
+  background: rgba(217, 83, 79, 0.15);
+  color: var(--danger);
+}
+
+.transfer-panel form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.transfer-panel input,
+.transfer-panel select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #dfe7f5;
+  border-radius: 0.75rem;
+}
+
+.transfer-panel button {
+  padding: 0.85rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: var(--primary);
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.section-title {
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.partners {
+  padding: 3rem 5%;
+}
+
+.logo-track {
+  display: flex;
+  gap: 3rem;
+  animation: scroll 20s linear infinite;
+}
+
+.logo-track img {
+  width: 90px;
+  filter: grayscale(100%);
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.logo-track img:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.newsletter {
+  background: var(--secondary);
+  padding: 3rem 5%;
+  text-align: center;
+}
+
+.newsletter form {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.newsletter input {
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  border: 1px solid #cfd8ec;
+  min-width: 280px;
+}
+
+.newsletter button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.services {
+  padding: 3rem 5%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.service-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  border: 1px solid #e1e7f5;
+  text-align: center;
+}
+
+.service-card i {
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+footer.footer {
+  background: #081125;
+  color: #d7e6ff;
+  padding: 3rem 5%;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.brand-box {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 1rem;
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  border-radius: 0.75rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  max-width: 360px;
+}
+
+.social-icons a {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  color: #ffffff;
+  font-size: 0.85rem;
+}
+
+.social-icons a span {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .banner h1 {
+    font-size: 2.2rem;
+  }
+}
+
+

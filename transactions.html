@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BankPro | Account Details</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-olL7F2iGaGLjm+rXhN3kLBXjg5eQof8I4eAbOeXtfLOcOfeUeawuO/7dBDEuDfSU/EYEYVplpXglV2JdvYxS4g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="transactions.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <div class="logo">BankPro</div>
+        <ul class="nav-links">
+          <li><a href="accounts.html">Accounts</a></li>
+          <li><a href="transactions.html" class="active">Transactions</a></li>
+        </ul>
+        <div class="nav-icons">
+          <button aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>Search</span>
+          </button>
+          <button aria-label="Profile">
+            <i class="fa-regular fa-user"></i>
+            <span>Profile</span>
+          </button>
+        </div>
+      </nav>
+      <div class="banner">
+        <h1>BankPro</h1>
+        <p>Account Details</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel">
+        <div class="section-title">Single Account Overview</div>
+        <div class="single-account">
+          <div>
+            <h4>Account Holder</h4>
+            <p>Alekhya</p>
+          </div>
+          <div>
+            <h4>Account Number</h4>
+            <p>9823 4432</p>
+          </div>
+          <div>
+            <h4>Account Type</h4>
+            <p>Savings Account</p>
+          </div>
+          <div>
+            <h4>Current Balance</h4>
+            <p>₹ 48,250.00</p>
+          </div>
+          <div>
+            <h4>Status</h4>
+            <p><span class="badge success">Active</span></p>
+          </div>
+          <div>
+            <h4>Created On</h4>
+            <p>2020-06-15</p>
+          </div>
+        </div>
+        <div class="account-actions">
+          <button type="button">Deposit</button>
+          <button type="button">Withdraw</button>
+          <button type="button">Transfer</button>
+          <button type="button">Download Statement</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-title">Transaction History</div>
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>Txn ID</th>
+                <th>Type</th>
+                <th>Amount</th>
+                <th>Date</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>TXN001</td>
+                <td>DEPOSIT</td>
+                <td>₹ 10,000.00</td>
+                <td>2025-01-01</td>
+                <td><span class="badge success">SUCCESS</span></td>
+              </tr>
+              <tr>
+                <td>TXN002</td>
+                <td>WITHDRAW</td>
+                <td>₹ 5,000.00</td>
+                <td>2025-01-03</td>
+                <td><span class="badge success">SUCCESS</span></td>
+              </tr>
+              <tr>
+                <td>TXN003</td>
+                <td>TRANSFER</td>
+                <td>₹ 2,500.00</td>
+                <td>2025-01-05</td>
+                <td><span class="badge success">SUCCESS</span></td>
+              </tr>
+              <tr>
+                <td>TXN004</td>
+                <td>WITHDRAW</td>
+                <td>₹ 1,200.00</td>
+                <td>2025-01-08</td>
+                <td><span class="badge failed">FAILED</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel transfer-panel">
+        <div class="section-title">Transfer Funds (Static)</div>
+        <form>
+          <input type="text" placeholder="Recipient Name" />
+          <input type="text" placeholder="Account Number" />
+          <select>
+            <option>Select Account Type</option>
+            <option>Savings</option>
+            <option>Current</option>
+            <option>Salary</option>
+          </select>
+          <input type="number" placeholder="Amount" />
+          <button type="button">Send Transfer</button>
+        </form>
+      </section>
+    </main>
+
+    <section class="partners">
+      <div class="section-title">Partner Banks</div>
+      <div class="logo-track">
+        <img src="https://dummyimage.com/90x40/0f3057/ffffff&text=Bank+One" alt="Partner 1" />
+        <img src="https://dummyimage.com/90x40/1361c6/ffffff&text=Fin+Corp" alt="Partner 2" />
+        <img src="https://dummyimage.com/90x40/17b890/ffffff&text=Trust" alt="Partner 3" />
+        <img src="https://dummyimage.com/90x40/0f3057/ffffff&text=Secure" alt="Partner 4" />
+        <img src="https://dummyimage.com/90x40/1361c6/ffffff&text=PayCo" alt="Partner 5" />
+        <img src="https://dummyimage.com/90x40/17b890/ffffff&text=Allied" alt="Partner 6" />
+        <img src="https://dummyimage.com/90x40/0f3057/ffffff&text=Bank+One" alt="Partner duplicate" />
+        <img src="https://dummyimage.com/90x40/1361c6/ffffff&text=Fin+Corp" alt="Partner duplicate" />
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <h2>NEWSLETTER</h2>
+      <p>Stay informed with the latest updates and insights from BankPro.</p>
+      <form>
+        <input type="email" placeholder="Enter your email" />
+        <button type="button">Subscribe</button>
+      </form>
+    </section>
+
+    <section class="services">
+      <div class="service-card">
+        <i class="fa-solid fa-shield"></i>
+        <h3>Secure Banking</h3>
+        <p>Advanced encryption safeguards your money and personal data.</p>
+      </div>
+      <div class="service-card">
+        <i class="fa-solid fa-headset"></i>
+        <h3>24x7 Support</h3>
+        <p>Dedicated specialists are here to assist you round the clock.</p>
+      </div>
+      <div class="service-card">
+        <i class="fa-solid fa-bolt"></i>
+        <h3>Fast Transactions</h3>
+        <p>Experience instant transfers across all domestic accounts.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-box">BANKPRO</div>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+              <span>Facebook</span>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <i class="fa-brands fa-twitter"></i>
+              <span>Twitter</span>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+              <span>YouTube</span>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>📍Hyderabad, India</p>
+          <p>📞+91 9876543210</p>
+          <p>✉support@bankpro.com</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
